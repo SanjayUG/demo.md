@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+  <!-- Circle -->
+  <circle cx="80" cy="80" r="50" fill="none" stroke="#3498db" stroke-width="3"/>
+
+  <!-- Rectangle -->
+  <rect x="160" y="30" width="100" height="100" fill="none" stroke="#e74c3c" stroke-width="3"/>
+
+  <!-- Line -->
+  <line x1="300" y1="30" x2="380" y2="130" stroke="#2ecc71" stroke-width="3"/>
+
+  <!-- Ellipse -->
+  <ellipse cx="80" cy="170" rx="50" ry="25" fill="none" stroke="#f39c12" stroke-width="3"/>
+
+  <!-- Triangle (polygon) -->
+  <polygon points="210,170 180,130 240,130" fill="none" stroke="#9b59b6" stroke-width="3"/>
+
+  <!-- Path (freeform) -->
+  <path d="M 300 150 Q 340 100 380 150" fill="none" stroke="#1abc9c" stroke-width="3"/>
+</svg>   
