@@ -4,3 +4,5 @@
 
 
 ![Trig](./trig.svg)   
+
+![Formulas](./formulas.svg)   
