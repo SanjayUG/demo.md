@@ -3,4 +3,4 @@
 ![Shapes](./shapes.svg)   
 
 
-![Trig](./diagrams/trig.svg)   
+![Trig](./trig.svg)   
