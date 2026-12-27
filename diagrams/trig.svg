@@ -1,0 +1,13 @@
+<!-- FILE: diagrams/trig.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="280" font-family="Arial" font-size="14">
+  <polygon points="60,240 60,60 300,240" fill="none" stroke="#2c3e50" stroke-width="2.5"/>
+  <rect x="60" y="225" width="15" height="15" fill="none" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="15" y="155" fill="#e74c3c" font-size="18" font-weight="bold">P</text>
+  <text x="160" y="265" fill="#3498db" font-size="18" font-weight="bold">B</text>
+  <text x="180" y="140" fill="#27ae60" font-size="18" font-weight="bold">H</text>
+  <path d="M 90 240 A 30 30 0 0 0 85 220" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <text x="95" y="225" fill="#f39c12" font-size="16">θ</text>
+  <text x="200" y="60" fill="#e74c3c">sin θ = P/H</text>
+  <text x="200" y="85" fill="#3498db">cos θ = B/H</text>
+  <text x="200" y="110" fill="#27ae60">tan θ = P/B</text>
+</svg>   
