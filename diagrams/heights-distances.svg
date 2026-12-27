@@ -1,0 +1,11 @@
+<!-- FILE: diagrams/heights-distances.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" font-family="Arial" font-size="13">
+  <rect x="60" y="60" width="40" height="150" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="100" y1="210" x2="300" y2="210" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="300" y1="210" x2="100" y2="60" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="5"/>
+  <path d="M 270 210 A 30 30 0 0 0 275 195" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <text x="255" y="200" fill="#f39c12" font-size="16">θ</text>
+  <text x="35" y="140" fill="#2c3e50" font-size="16" font-weight="bold">h</text>
+  <text x="180" y="230" fill="#3498db" font-size="16" font-weight="bold">d</text>
+  <text x="100" y="250" fill="#e74c3c" font-weight="bold">tan θ = h/d</text>
+</svg>   
