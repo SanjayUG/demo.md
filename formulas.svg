@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" font-family="Arial" font-size="13">
+
+  <!-- Title -->
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#2c3e50">SSC CGL – SVG Formula Sheet</text>
+  <line x1="50" y1="45" x2="850" y2="45" stroke="#2c3e50" stroke-width="1"/>
+
+  <!-- ==================== SECTION 1: 2D SHAPES ==================== -->
+  <text x="50" y="80" font-size="16" font-weight="bold" fill="#e74c3c">2D Shapes</text>
+
+  <!-- Square -->
+  <rect x="50" y="100" width="70" height="70" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <text x="75" y="140" fill="#2c3e50">a</text>
+  <text x="50" y="190" fill="#e74c3c" font-weight="bold">A = a², P = 4a</text>
+
+  <!-- Rectangle -->
+  <rect x="180" y="100" width="110" height="65" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <text x="220" y="138" fill="#2c3e50">l</text>
+  <text x="280" y="138" fill="#2c3e50">b</text>
+  <text x="180" y="190" fill="#e74c3c" font-weight="bold">A = l×b, P = 2(l+b)</text>
+
+  <!-- Triangle -->
+  <polygon points="370,165 405,100 440,165" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="405" y1="100" x2="405" y2="165" stroke="#e74c3c" stroke-width="1" stroke-dasharray="4"/>
+  <text x="410" y="138" fill="#e74c3c">h</text>
+  <text x="385" y="180" fill="#2c3e50">b</text>
+  <text x="355" y="190" fill="#e74c3c" font-weight="bold">A = ½bh</text>
+
+  <!-- Circle -->
+  <circle cx="530" cy="135" r="40" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <circle cx="530" cy="135" r="2" fill="#2c3e50"/>
+  <line x1="530" y1="135" x2="570" y2="135" stroke="#e74c3c" stroke-width="2"/>
+  <text x="545" y="130" fill="#e74c3c">r</text>
+  <text x="500" y="190" fill="#e74c3c" font-weight="bold">A = πr², C = 2πr</text>
+
+  <!-- Trapezium -->
+  <polygon points="630,165 680,100 740,100 790,165" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="710" y1="100" x2="710" y2="165" stroke="#e74c3c" stroke-width="1" stroke-dasharray="4"/>
+  <text x="715" y="138" fill="#e74c3c">h</text>
+  <text x="695" y="95" fill="#2c3e50">a</text>
+  <text x="690" y="180" fill="#2c3e50">b</text>
+  <text x="650" y="190" fill="#e74c3c" font-weight="bold">A = ½(a+b)h</text>
+
+  <!-- ==================== SECTION 2: TRIGONOMETRY ==================== -->
+  <text x="50" y="240" font-size="16" font-weight="bold" fill="#e74c3c">Trigonometry</text>
+
+  <!-- Right Triangle (large) -->
+  <polygon points="80,400 80,270 320,400" fill="none" stroke="#2c3e50" stroke-width="2.5"/>
+  <!-- Right angle mark -->
+  <rect x="80" y="385" width="15" height="15" fill="none" stroke="#2c3e50" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="30" y="340" fill="#e74c3c" font-size="18" font-weight="bold">P</text>
+  <text x="180" y="425" fill="#3498db" font-size="18" font-weight="bold">B</text>
+  <text x="190" y="320" fill="#27ae60" font-size="18" font-weight="bold">H</text>
+  <!-- Angle arc -->
+  <path d="M 110 400 A 30 30 0 0 0 105 380" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <text x="115" y="385" fill="#f39c12" font-size="16">θ</text>
+
+  <!-- Ratios table (as text) -->
+  <text x="380" y="270" fill="#2c3e50" font-size="15" font-weight="bold">Ratios:</text>
+  <text x="380" y="295" fill="#e74c3c" font-size="14">sin θ = P/H</text>
+  <text x="380" y="315" fill="#3498db" font-size="14">cos θ = B/H</text>
+  <text x="380" y="335" fill="#27ae60" font-size="14">tan θ = P/B</text>
+  <text x="380" y="355" fill="#9b59b6" font-size="14">cosec θ = H/P</text>
+  <text x="380" y="375" fill="#f39c12" font-size="14">sec θ = H/B</text>
+  <text x="380" y="395" fill="#1abc9c" font-size="14">cot θ = B/P</text>
+
+  <!-- Identities -->
+  <text x="550" y="270" fill="#2c3e50" font-size="15" font-weight="bold">Identities:</text>
+  <text x="550" y="295" fill="#c0392b" font-size="14">sin²θ + cos²θ = 1</text>
+  <text x="550" y="315" fill="#c0392b" font-size="14">1 + tan²θ = sec²θ</text>
+  <text x="550" y="335" fill="#c0392b" font-size="14">1 + cot²θ = cosec²θ</text>
+
+  <!-- ==================== SECTION 3: 3D SHAPES ==================== -->
+  <text x="50" y="470" font-size="16" font-weight="bold" fill="#e74c3c">3D Shapes</text>
+
+  <!-- Cylinder -->
+  <ellipse cx="120" cy="500" rx="40" ry="15" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="80" y1="500" x2="80" y2="580" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="160" y1="500" x2="160" y2="580" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="120" cy="580" rx="40" ry="15" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="120" y1="580" x2="160" y2="580" stroke="#e74c3c" stroke-width="2"/>
+  <text x="135" y="595" fill="#e74c3c">r</text>
+  <line x1="170" y1="500" x2="170" y2="580" stroke="#3498db" stroke-width="1" stroke-dasharray="4"/>
+  <text x="175" y="545" fill="#3498db">h</text>
+  <text x="50" y="620" fill="#e74c3c" font-weight="bold">CSA = 2πrh</text>
+  <text x="50" y="638" fill="#e74c3c" font-weight="bold">V = πr²h</text>
+
+  <!-- Cone -->
+  <polygon points="320,500 280,580 360,580" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="320" cy="580" rx="40" ry="12" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="320" y1="500" x2="320" y2="580" stroke="#e74c3c" stroke-width="1" stroke-dasharray="4"/>
+  <text x="325" y="545" fill="#e74c3c">h</text>
+  <line x1="320" y1="580" x2="360" y2="580" stroke="#3498db" stroke-width="2"/>
+  <text x="335" y="595" fill="#3498db">r</text>
+  <line x1="320" y1="500" x2="360" y2="580" stroke="#27ae60" stroke-width="2"/>
+  <text x="345" y="535" fill="#27ae60">l</text>
+  <text x="260" y="620" fill="#e74c3c" font-weight="bold">CSA = πrl</text>
+  <text x="260" y="638" fill="#e74c3c" font-weight="bold">V = ⅓πr²h</text>
+  <text x="260" y="656" fill="#27ae60" font-size="12">l = √(r²+h²)</text>
+
+  <!-- Sphere -->
+  <circle cx="500" cy="545" r="45" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="500" cy="545" rx="45" ry="12" fill="none" stroke="#2c3e50" stroke-width="1" stroke-dasharray="4"/>
+  <line x1="500" y1="545" x2="545" y2="545" stroke="#e74c3c" stroke-width="2"/>
+  <text x="515" y="540" fill="#e74c3c">r</text>
+  <text x="460" y="620" fill="#e74c3c" font-weight="bold">SA = 4πr²</text>
+  <text x="460" y="638" fill="#e74c3c" font-weight="bold">V = 4/3 πr³</text>
+
+  <!-- Cube (isometric) -->
+  <polygon points="650,510 700,490 750,510 700,530" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="650" y1="510" x2="650" y2="570" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="750" y1="510" x2="750" y2="570" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="700" y1="530" x2="700" y2="590" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="650" y1="570" x2="700" y2="590" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="750" y1="570" x2="700" y2="590" stroke="#2c3e50" stroke-width="2"/>
+  <text x="705" y="510" fill="#2c3e50">a</text>
+  <text x="650" y="620" fill="#e74c3c" font-weight="bold">SA = 6a²</text>
+  <text x="650" y="638" fill="#e74c3c" font-weight="bold">V = a³</text>
+
+  <!-- ==================== SECTION 4: CIRCLE THEOREMS ==================== -->
+  <text x="50" y="690" font-size="16" font-weight="bold" fill="#e74c3c">Circle Properties</text>
+
+  <!-- Angle in semicircle -->
+  <path d="M 80 780 A 60 60 0 0 1 200 780" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="80" y1="780" x2="200" y2="780" stroke="#2c3e50" stroke-width="2"/>
+  <polygon points="140,780 100,730 180,730" fill="none" stroke="#e74c3c" stroke-width="1.5"/>
+  <rect x="133" y="770" width="10" height="10" fill="none" stroke="#e74c3c" stroke-width="1"/>
+  <text x="105" y="720" fill="#e74c3c" font-weight="bold">90°</text>
+  <text x="80" y="800" fill="#2c3e50" font-size="12">Angle in semicircle = 90°</text>
+
+  <!-- Inscribed angle -->
+  <circle cx="320" cy="750" r="50" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="270" y1="720" x2="370" y2="720" stroke="#e74c3c" stroke-width="2"/>
+  <line x1="270" y1="720" x2="320" y2="795" stroke="#3498db" stroke-width="1.5"/>
+  <line x1="370" y1="720" x2="320" y2="795" stroke="#3498db" stroke-width="1.5"/>
+  <text x="310" y="760" fill="#3498db">θ</text>
+  <text x="290" y="710" fill="#e74c3c" font-size="12">2θ</text>
+  <text x="270" y="820" fill="#2c3e50" font-size="12">Angle at centre = 2 × angle at circumference</text>
+
+  <!-- ==================== SECTION 5: HEIGHTS & DISTANCES ==================== -->
+  <text x="50" y="860" font-size="16" font-weight="bold" fill="#e74c3c">Heights &amp; Distances</text>
+
+  <!-- Building with angle of elevation -->
+  <rect x="100" y="890" width="40" height="100" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="140" y1="990" x2="250" y2="990" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="250" y1="990" x2="140" y2="890" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="5"/>
+  <path d="M 230 990 A 25 25 0 0 0 235 975" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <text x="220" y="980" fill="#f39c12">θ</text>
+  <text x="80" y="945" fill="#2c3e50">h</text>
+  <text x="170" y="1005" fill="#3498db">d</text>
+  <text x="60" y="1030" fill="#e74c3c" font-weight="bold">tan θ = h/d</text>
+
+  <!-- Tower with angle of depression -->
+  <rect x="400" y="890" width="40" height="100" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="440" y1="990" x2="550" y2="990" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="440" y1="890" x2="550" y2="990" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="5"/>
+  <line x1="440" y1="890" x2="500" y2="890" stroke="#2c3e50" stroke-width="1" stroke-dasharray="3"/>
+  <path d="M 500 890 A 25 25 0 0 1 495 905" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <text x="480" y="885" fill="#f39c12">θ</text>
+  <text x="380" y="945" fill="#2c3e50">h</text>
+  <text x="470" y="1005" fill="#3498db">d</text>
+  <text x="380" y="1030" fill="#e74c3c" font-weight="bold">tan θ = h/d</text>
+
+  <!-- ==================== SECTION 6: FILL & COLOR DEMO ==================== -->
+  <text x="50" y="1070" font-size="16" font-weight="bold" fill="#e74c3c">Fill &amp; Color (for highlighting)</text>
+
+  <!-- Filled triangle -->
+  <polygon points="80,1140 120,1090 160,1140" fill="#3498db" fill-opacity="0.3" stroke="#2c3e50" stroke-width="2"/>
+  <text x="85" y="1155" fill="#2c3e50" font-size="11">Filled shape</text>
+
+  <!-- Filled circle (sector highlight) -->
+  <circle cx="250" cy="1115" r="30" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <path d="M 250 1115 L 250 1085 A 30 30 0 0 1 276 1100 Z" fill="#e74c3c" fill-opacity="0.4" stroke="none"/>
+  <text x="220" y="1155" fill="#2c3e50" font-size="11">Sector highlighted</text>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <line x1="350" y1="1115" x2="420" y2="1115" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="355" y="1105" fill="#2c3e50" font-size="11">Arrow (for vectors, flow)</text>
+
+  <!-- Dashed line -->
+  <line x1="350" y1="1145" x2="420" y2="1145" stroke="#e74c3c" stroke-width="2" stroke-dasharray="6"/>
+  <text x="355" y="1160" fill="#2c3e50" font-size="11">Dashed (for height, radius)</text>
+
+  <!-- ==================== SECTION 7: GEOMETRIC PROPERTIES ==================== -->
+  <text x="50" y="1190" font-size="16" font-weight="bold" fill="#e74c3c">Geometric Properties</text>
+
+</svg>   
